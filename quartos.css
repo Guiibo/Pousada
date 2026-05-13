@@ -1,0 +1,178 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f3f3f3;
+}
+
+/* TOPO */
+
+.topo{
+    width: 100%;
+    background-color: #fff;
+    padding: 20px 0;
+}
+
+.container{
+    width: 1100px;
+    margin: 0 auto;
+}
+
+.topo-conteudo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    font-size: 32px;
+    color: #555;
+}
+
+.logo span{
+    color: #4ea0ff;
+}
+
+.menu a{
+    text-decoration: none;
+    color: #555;
+    margin-left: 30px;
+    font-size: 14px;
+}
+
+/* BANNER */
+
+.banner{
+    width: 100%;
+    height: 250px;
+    background-image: url("./assets/img-fundo.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+/* SEÇÕES */
+
+.secao{
+    width: 100%;
+    padding: 80px 0;
+}
+
+.titulo-secao{
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.titulo-secao h2{
+    font-size: 45px;
+    color: #555;
+    margin-bottom: 20px;
+    font-weight: normal;
+}
+
+.titulo-secao p{
+    color: #777;
+    font-size: 18px;
+}
+
+/* GALERIA */
+
+.galeria{
+    width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.imagem-quarto{
+    width: 32%;
+}
+
+.imagem-quarto img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+
+/* INFORMAÇÕES */
+
+.informacoes{
+    width: 1100px;
+    margin: 50px auto 0 auto;
+}
+
+.informacoes h3{
+    text-align: center;
+    margin-bottom: 40px;
+    color: #444;
+    font-size: 28px;
+}
+
+.lista-informacoes{
+    display: flex;
+    justify-content: space-between;
+}
+
+.item-lista{
+    width: 23%;
+}
+
+.item-lista ul li{
+    margin-bottom: 18px;
+    color: #555;
+    font-size: 18px;
+}
+
+/* RODAPÉ */
+
+.rodape{
+    width: 100%;
+    background-color: #4fa58a;
+    padding-top: 40px;
+}
+
+.contato{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 40px;
+}
+
+.titulo-rodape{
+    width: 250px;
+}
+
+.titulo-rodape h2{
+    color: #fff;
+    font-size: 34px;
+}
+
+.item-contato{
+    display: flex;
+    align-items: center;
+    width: 250px;
+}
+
+.item-contato img{
+    width: 40px;
+    margin-right: 15px;
+}
+
+.item-contato p{
+    color: #fff;
+    font-size: 18px;
+}
+
+.copyright{
+    border-top: 1px solid #6cc0a6;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.copyright p{
+    color: #fff;
+    font-size: 18px;
+}
